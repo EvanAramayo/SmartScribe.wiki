@@ -1,0 +1,2 @@
+## Purpose
+This page includes details about the Web APIs and cloud functions utilized by the app. It features descriptions of the API endpoints, including the request methods, formats for both requests and responses, as well as the authentication methods implemented.
