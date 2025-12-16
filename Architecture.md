@@ -7,7 +7,7 @@ This document outlines the architecture of the SmartScribe app, providing a deta
 The following illustration represents the architecture of the SmartScribe app, showing how the frontend and backend components interact.
 
 **Architecture Diagram**
-work-in-progress
+![Work in Progress](https://drive.google.com/uc?id=1N9m6Sf82mTrGdlCSBEtMK-ORHabe0Lxk)
 ---
 
 ### Frontend Architecture
